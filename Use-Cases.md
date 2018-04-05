@@ -1,6 +1,7 @@
 ## Create an RGB Frame
 Demographic: A user owns an Android 7.0 phone and a HandheldRgb<br>
 User must be able to launch Android app and navigate to screen that creates RGB frames<br>
+User must be able to set the display being used (32 or 64 pixels)<br>
 User must be able to set the color of each pixel independently<br>
 User must be able to save the array of colored pixels for later review<br>
 User must be able to set a name for saving the array of colored pixels<br>
