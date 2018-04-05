@@ -14,6 +14,7 @@ User must be able to launch Android app and navigate to screen that displays sav
 User must be able to scroll a list displaying all previous saved RGB frames created by them<br>
 User must be able to scroll a list displaying all RGB frames saved online by others<br>
 User must be able to scroll view a full screen version of a saved frame<br>
+User must be able to select a button to edit the saved frame <br>
 User must be able to upload a saved frame immediately to a connected HandheldRgb<br>
 User must be able to delete a saved frame<br>
 
