@@ -4,6 +4,7 @@ User must be able to launch Android app and navigate to screen that creates RGB 
 User must be able to set the color of each pixel independently<br>
 User must be able to save the array of colored pixels for later review<br>
 User must be able to immediately upload the pixel frame to a connected HandheldRgb<br>
+User must be able to reset the pixel frame to the default state by pressing a single button<br>
 
 ## Use case: Review created RGB Frames
 Demographic: A user owns an Android 7.0 phone and a HandheldRgb<br>
