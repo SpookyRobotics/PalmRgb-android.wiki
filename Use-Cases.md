@@ -31,3 +31,8 @@ User must be able to launch Android app and navigate to screen that creates RGB 
 User must be able to select between different color palettes<br>
 User must be able to set the color of each pixel independently. The only colors available are from the currently selected palette<br>
 
+## View Connection Status
+Demographic: A user owns an Android 7.0 phone and a HandheldRgb<br>
+User must be able to launch Android app and navigate to screen that displays connected status<br>
+User must be able to determine whether or not the HandheldRgb is connected to the phone <br>
+When the HandheldRgb disconnects or connects to the phone, the connection status indicator should change within 10 seconds to the correct state<br>
