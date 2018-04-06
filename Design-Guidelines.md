@@ -7,6 +7,10 @@ In general we always:
 - Store cross activity data in a service, persistent storage, or injectable model
 - Use constructor injection whenever possible. We only use field injection when injecting classes we don't own like services, fragments and activities
 
+## Navigation
+- We use one activity with multiple fragments
+- Descending into another activity is simulated by showing a new fragment with an up navigation arrow in the toolbar and hiding the navigation bar. This is accomplished in DefaultActivity.showFragment and DefaultFragment.onHiddenChanged
+
 ## Activities Design
 - All activities will contain a fragment if any user interface is to be displayed.<br>
 - A fragment will contain a presenter, and a view if any user interface is to be displayed.<br>
