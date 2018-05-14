@@ -19,6 +19,7 @@ In general we always:
 - The presenter with a view will subscribe to any events it needs from the view as soon as possible. It will then update the view state by calling any appropriate functions. In a terminating lifecycle function (onPause, onStop or onDestroy) the presenter will unsubscribe from the view. The terminating function must correspond to the initiating function (onStart -> onStop, onCreate -> onDestroy)<br>
 - The Presenter only responds to data events from the view or the model. Click actions are observed through the view. Background thread actions and results are observed through the model.
 - The model is used for communicating with background services, communication and signalling outside of the Android lifecycle, and starting asynchronous tasks. 
+- Always prefer to react to activity state changes versus saving the changes. We are attempting to interface with Android in a functional way. Hence, do not save state is resumed or state is paused, and write code later that checks that. Instead, we subscribe to callbacks in onResume and unsubscribe in onPause. Less state to maintain makes code easier to modify in the future.
 
 ## Views
 - When possible avoid using a fixed value for view sizes. Prefer anchors and percentages of the Parent view group
