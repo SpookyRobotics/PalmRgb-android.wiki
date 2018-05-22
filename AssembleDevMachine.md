@@ -44,3 +44,7 @@
 11. Follow the installation instruction in the device terminal. The installation process should complete with System restart
 12. After the completion of installation process, you can find “Pimoroni“ folder in the "home" directory.
 13. To verify if assembly was performed correctly, run one of the example python scripts in "/home/Pimoroni/unicornhat/examples", by using "sudo python 'script_name'" command and check the lights on "Unicorn" color array board are following required pattern
+
+***
+
+This document was orignally put together By Mila2010 and JonColon
