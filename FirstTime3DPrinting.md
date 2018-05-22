@@ -1,6 +1,4 @@
-# Step X: 3D Printing
-
-`For the step x we are going to use the following components:`
+`For the our initial 3D print we are going to use the following components:`
  
 * Ready to use 3D Printer ("[Lulzbot TAZ](https://www.lulzbot.com)" FDM 3D Printer used for this tutorial)
 * FreeCAD Software (if you need to improve your knowledge of building 3d objects in CAD, please refer to [this](https://www.youtube.com/playlist?list=PL6fZ68Cq3L8k0JhxnIVjZQN26cn9idJrj) tutorial) 
@@ -25,3 +23,7 @@
 13.	Using available printer’s controls, choose input file on the SD card and start printing 
 14.	Observe printing 
 15.	When printing has been finished, carefully detach printed shape from printing plate using any useful tool
+
+
+***
+This document originally put together by Mila2010
